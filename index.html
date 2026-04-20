@@ -1,0 +1,480 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Resplandor — Stanley Kubrick</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Special+Elite&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/estilos.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════
+       NAV
+  ══════════════════════════════ -->
+  <nav id="navbar">
+    <a href="#" class="nav-logo">El Resplandor</a>
+    <ul class="nav-links">
+      <li><a href="#synopsis">La Historia</a></li>
+      <li><a href="#cast">Reparto</a></li>
+      <li><a href="#trailer">Trailer</a></li>
+      <li><a href="#gallery">Galería</a></li>
+      <li><a href="#director">Kubrick</a></li>
+      <li><a href="#tickets" class="nav-cta">Reservar Tickets</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════════════════════
+       HERO — con video de fondo
+  ══════════════════════════════ -->
+  <section id="hero">
+
+    <div class="hero-bg"></div>
+
+    <!-- 🎬 VIDEO DE FONDO -->
+    <!-- Coloca tu archivo en: assets/hero-video.mp4
+         Formatos recomendados: .mp4 (H.264) y .webm para mayor compatibilidad -->
+    <video
+      class="hero-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="assets/hero-poster.jpg"
+    >
+      <source src="assets/hero-video.webm" type="video/webm" />
+      <source src="media/bgvideo.mp4"  type="video/mp4"  />
+      <!-- Fallback: si el navegador no soporta video, se ve el poster -->
+    </video>
+
+    <!-- Overlay oscuro encima del video -->
+    <div class="hero-video-overlay"></div>
+
+    <!-- Patrón de alfombra encima del overlay -->
+    <div class="hero-pattern"></div>
+
+    <!-- Gota de sangre -->
+    <div class="blood-drip"></div>
+
+    <!-- Contenido del hero -->
+    <p class="hero-eyebrow">Stanley Kubrick presenta</p>
+    <img src="img/mvlogo.png" alt="El Resplandor" class="hero-logo" />
+    <p class="hero-subtitle">"Here's Johnny"</p>
+    <p class="hero-meta">1980 &nbsp;·&nbsp; R &nbsp;·&nbsp; 2h 24min &nbsp;·&nbsp; Terror Psicológico</p>
+
+    <div class="hero-cta-group">
+      <a href="#tickets" class="btn-primary">Reservar Tickets</a>
+      <a href="#trailer" class="btn-outline">Ver Trailer</a>
+    </div>
+
+    <!-- Control de mute/unmute -->
+    <button class="hero-mute-btn" id="muteBtn" title="Activar/desactivar sonido">
+      <span id="muteIcon">🔇</span>
+    </button>
+
+    <div class="hero-scroll">
+      <span>Desplázate</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       RATING STRIP
+  ══════════════════════════════ -->
+  <div id="rating-strip">
+    <div class="rating-item">
+      <div>
+        <div class="rating-score">8.4</div>
+        <div>IMDb</div>
+      </div>
+    </div>
+    <div class="rating-item">🏆 &nbsp; Nominada al BAFTA — Mejor Dirección</div>
+    <div class="rating-item">🎬 &nbsp; Seleccionada para preservación en el Registro Nacional de Cine</div>
+    <div class="rating-item">⭐ &nbsp; "Una obra maestra del horror" — Cahiers du Cinéma</div>
+  </div>
+
+  <!-- ══════════════════════════════
+       SYNOPSIS
+  ══════════════════════════════ -->
+  <section id="synopsis">
+    <div class="synopsis-visual reveal">
+      <div class="synopsis-poster">
+        <div class="poster-overlay"></div>
+      </div>
+      <div class="synopsis-rating-badge">
+        <span class="badge-r">R</span>
+      </div>
+    </div>
+    <div class="synopsis-text reveal">
+      <p class="section-label">La Historia</p>
+      <h2 class="section-title">El Overlook Hotel<br />los está esperando.</h2>
+      <p class="synopsis-body">
+        Jack Torrance, un escritor en crisis, acepta el trabajo de guardián de invierno del aislado Hotel Overlook en las montañas de Colorado, con la esperanza de superar su bloqueo creativo. Junto a su esposa Wendy y su hijo Danny, quien posee un inquietante don extrasensorial llamado "el resplandor", Jack se instala en el gigantesco hotel vacío.
+      </p>
+      <p class="synopsis-body">
+        Mientras las semanas de aislamiento pasan, una presencia maligna que habita el hotel comienza a apoderarse de la mente de Jack, desencadenando una espiral de violencia y terror de la que nadie podrá escapar fácilmente.
+      </p>
+      <div class="synopsis-facts">
+        <div class="fact-item">
+          <div class="fact-label">Director</div>
+          <div class="fact-value">Stanley Kubrick</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Año</div>
+          <div class="fact-value">1980</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Basada en la novela de</div>
+          <div class="fact-value">Stephen King</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Duración</div>
+          <div class="fact-value">2h 24min</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Estudio</div>
+          <div class="fact-value">Warner Bros. Pictures</div>
+        </div>
+        <div class="fact-item">
+          <div class="fact-label">Género</div>
+          <div class="fact-value">Terror Psicológico</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       QUOTE BANNER
+  ══════════════════════════════ -->
+  <div id="quote-banner">
+    <span class="quote-mark">"</span>
+    <p class="quote-text">All work and no play<br />makes Jack a dull boy.</p>
+    <p class="quote-author">— Jack Torrance &nbsp;·&nbsp; El Resplandor, 1980</p>
+  </div>
+
+  <!-- ══════════════════════════════
+       CAST
+  ══════════════════════════════ -->
+  <section id="cast">
+    <p class="section-label">El Reparto</p>
+    <h2 class="section-title">Actores Principales</h2>
+    <div class="divider"></div>
+
+    <div class="cast-grid reveal">
+      <div class="cast-card">
+        <div class="cast-bg cast-bg--jn">JN</div>
+        <div class="cast-icon">🪓</div>
+        <div class="cast-gradient"></div>
+        <div class="cast-info">
+          <div class="cast-name">Jack Nicholson</div>
+          <div class="cast-role">Jack Torrance</div>
+        </div>
+      </div>
+      <div class="cast-card">
+        <div class="cast-bg cast-bg--sd">SD</div>
+        <div class="cast-icon">😨</div>
+        <div class="cast-gradient"></div>
+        <div class="cast-info">
+          <div class="cast-name">Shelley Duvall</div>
+          <div class="cast-role">Wendy Torrance</div>
+        </div>
+      </div>
+      <div class="cast-card">
+        <div class="cast-bg cast-bg--dl">DL</div>
+        <div class="cast-icon">🛴</div>
+        <div class="cast-gradient"></div>
+        <div class="cast-info">
+          <div class="cast-name">Danny Lloyd</div>
+          <div class="cast-role">Danny Torrance</div>
+        </div>
+      </div>
+      <div class="cast-card">
+        <div class="cast-bg cast-bg--sc">SC</div>
+        <div class="cast-icon">🍳</div>
+        <div class="cast-gradient"></div>
+        <div class="cast-info">
+          <div class="cast-name">Scatman Crothers</div>
+          <div class="cast-role">Dick Hallorann</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       TRAILER
+  ══════════════════════════════ -->
+  <section id="trailer">
+    <p class="section-label">Trailer Oficial</p>
+    <h2 class="section-title">Mira el Trailer</h2>
+    <div class="divider"></div>
+
+    <div class="trailer-wrapper reveal">
+      <div class="trailer-frame">
+        <div class="tc-tl trailer-corner"></div>
+        <div class="tc-tr trailer-corner"></div>
+        <div class="tc-bl trailer-corner"></div>
+        <div class="tc-br trailer-corner"></div>
+        <iframe
+          src="https://www.youtube.com/embed/5Cb3ik6zP2I"
+          title="El Resplandor — Trailer Oficial"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       GALLERY
+  ══════════════════════════════ -->
+  <section id="gallery">
+    <p class="section-label">Galería</p>
+    <h2 class="section-title">Escenas Icónicas</h2>
+    <div class="divider"></div>
+
+    <div class="gallery-grid reveal">
+      <div class="gallery-item">
+        <div class="gallery-inner gallery-inner--1">
+          <span class="gallery-big-icon">🪓</span>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-label">La Puerta del Baño</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-inner gallery-inner--2">
+          <span class="gallery-icon">🛁</span>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-label">Habitación 237</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-inner gallery-inner--3">
+          <span class="gallery-icon">🎭</span>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-label">El Laberinto</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-inner gallery-inner--4">
+          <span class="gallery-icon">🛴</span>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-label">Los Pasillos</span></div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-inner gallery-inner--5">
+          <span class="gallery-icon">🍸</span>
+        </div>
+        <div class="gallery-overlay"><span class="gallery-label">El Bar Gold Room</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       TICKETS / RESERVA
+  ══════════════════════════════ -->
+  <section id="tickets">
+    <p class="section-label">Reservas</p>
+    <h2 class="section-title">Reserva tus Tickets</h2>
+    <div class="divider"></div>
+    <p class="tickets-intro reveal">
+      Selecciona la fecha y el cine de tu preferencia. Los tickets incluyen acceso
+      a la experiencia inmersiva de preludio en el lobby del Overlook.
+    </p>
+
+    <div class="date-selector reveal">
+      <button class="date-btn" data-day="viernes">
+        <span class="day">13</span>
+        <span class="month">Junio · Vie</span>
+      </button>
+      <button class="date-btn" data-day="sabado">
+        <span class="day">14</span>
+        <span class="month">Junio · Sáb</span>
+      </button>
+      <button class="date-btn" data-day="domingo">
+        <span class="day">15</span>
+        <span class="month">Junio · Dom</span>
+      </button>
+      <button class="date-btn" data-day="lunes">
+        <span class="day">16</span>
+        <span class="month">Junio · Lun</span>
+      </button>
+      <button class="date-btn" data-day="martes">
+        <span class="day">17</span>
+        <span class="month">Junio · Mar</span>
+      </button>
+    </div>
+
+    <div class="showtimes-panel" id="showtimes-panel">
+      <div class="showtime-group reveal">
+        <div class="showtime-venue">
+          <div class="venue-name">Cineplex Overlook — Sala IMAX</div>
+          <div class="venue-location">Av. Principal 1237, Ciudad</div>
+        </div>
+        <div class="showtime-slots">
+          <button class="time-slot" data-time="16:30">16:30</button>
+          <button class="time-slot" data-time="19:00">19:00</button>
+          <button class="time-slot" data-time="21:30">21:30</button>
+          <button class="time-slot sold-out" disabled>00:00 — AGOTADO</button>
+        </div>
+      </div>
+      <div class="showtime-group reveal">
+        <div class="showtime-venue">
+          <div class="venue-name">Cine Gold Room</div>
+          <div class="venue-location">Plaza Torres Gemelas, Nivel 3</div>
+        </div>
+        <div class="showtime-slots">
+          <button class="time-slot" data-time="17:00">17:00</button>
+          <button class="time-slot" data-time="20:15">20:15</button>
+          <button class="time-slot" data-time="22:45">22:45</button>
+        </div>
+      </div>
+      <div class="showtime-group reveal">
+        <div class="showtime-venue">
+          <div class="venue-name">The Torrance Theater — 4DX</div>
+          <div class="venue-location">Calle Kubrick 80, Zona Cultural</div>
+        </div>
+        <div class="showtime-slots">
+          <button class="time-slot" data-time="18:45">18:45</button>
+          <button class="time-slot" data-time="21:00">21:00</button>
+          <button class="time-slot sold-out" disabled>23:59 — AGOTADO</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-form" id="booking-form">
+      <h3 class="form-title">
+        Completa tu Reserva &nbsp;<span id="selected-time"></span>
+      </h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Nombre</label>
+          <input class="form-input" type="text" placeholder="Jack Torrance" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Apellido</label>
+          <input class="form-input" type="text" placeholder="Torrance" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Correo Electrónico</label>
+          <input class="form-input" type="email" placeholder="jack@overlook.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Teléfono</label>
+          <input class="form-input" type="tel" placeholder="+1 (800) OVERLOOK" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Tipo de Entrada</label>
+          <select class="form-select" id="ticket-type">
+            <option value="15">General — $15.00</option>
+            <option value="22">IMAX Premium — $22.00</option>
+            <option value="28">4DX Experiencia — $28.00</option>
+            <option value="45">VIP Lounge Overlook — $45.00</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Cantidad de Tickets</label>
+          <div class="ticket-qty">
+            <button class="qty-btn" id="qty-minus">−</button>
+            <div class="qty-display" id="qty-display">1</div>
+            <button class="qty-btn" id="qty-plus">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group full">
+          <label class="form-label">Método de Pago</label>
+          <select class="form-select">
+            <option>Tarjeta de Crédito / Débito</option>
+            <option>PayPal</option>
+            <option>Transferencia Bancaria</option>
+            <option>Criptomonedas</option>
+          </select>
+        </div>
+      </div>
+      <div class="price-summary">
+        <div>
+          <div class="price-label">Total a Pagar</div>
+          <div class="price-note" id="price-note">1 ticket × $15.00</div>
+        </div>
+        <div class="price-total" id="price-total">$15.00</div>
+      </div>
+      <div class="form-actions">
+        <button class="btn-primary" id="btn-confirm">Confirmar Reserva</button>
+        <button class="btn-outline btn-cancel" id="btn-cancel">Cancelar</button>
+      </div>
+    </div>
+
+    <div id="confirm-msg" class="confirm-msg hidden">
+      <div class="confirm-icon">🗝️</div>
+      <h3 class="confirm-title">¡Reserva Confirmada!</h3>
+      <p class="confirm-body">
+        Te enviamos un email con tu confirmación. El Overlook Hotel te espera.<br />
+        Recuerda: <em>"No te olvides de los gemelos".</em>
+      </p>
+      <button class="btn-outline" id="btn-reset">Hacer otra reserva</button>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       DIRECTOR
+  ══════════════════════════════ -->
+  <section id="director">
+    <div class="director-monogram reveal"></div>
+    <div class="reveal">
+      <p class="section-label section-label--left">El Maestro</p>
+      <h2 class="section-title section-title--left">Stanley Kubrick</h2>
+      <div class="director-bio">
+        <p>Stanley Kubrick (1928–1999) fue uno de los directores más influyentes y perfeccionistas de la historia del cine.</p>
+        <p>Para <em>El Resplandor</em>, Kubrick rodó escenas innumerables veces, exigiendo perfección obsesiva tanto en la actuación como en la composición visual.</p>
+        <p>La película transformó el hotel ficticio Overlook en uno de los escenarios más aterradores jamás creados.</p>
+      </div>
+      <div class="director-filmography">
+        <span class="film-tag">2001: A Space Odyssey</span>
+        <span class="film-tag">A Clockwork Orange</span>
+        <span class="film-tag">Barry Lyndon</span>
+        <span class="film-tag">Full Metal Jacket</span>
+        <span class="film-tag">Eyes Wide Shut</span>
+        <span class="film-tag">Lolita</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════
+       FOOTER
+  ══════════════════════════════ -->
+  <footer>
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">El Resplandor</a>
+      <p>Una película de Stanley Kubrick basada en la novela homónima de Stephen King.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="#synopsis">La Historia</a></li>
+        <li><a href="#cast">Reparto</a></li>
+        <li><a href="#trailer">Trailer</a></li>
+        <li><a href="#gallery">Galería</a></li>
+        <li><a href="#director">Stanley Kubrick</a></li>
+        <li><a href="#tickets">Reservar Tickets</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Información</h4>
+      <ul>
+        <li><a href="#">Prensa & Media</a></li>
+        <li><a href="#">Política de Privacidad</a></li>
+        <li><a href="#">Términos de Servicio</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    <span><span class="rating-badge-footer">R</span> &nbsp; © 1980 Warner Bros. Entertainment Inc.</span>
+    <span>Sitio web recreado con fines educativos.</span>
+  </div>
+
+  <script src="animations.js"></script>
+</body>
+</html>
